@@ -1,0 +1,8 @@
+{
+  "devDependencies": {
+    "@types/node-cron": "^3.0.11",
+    "i": "^0.3.7",
+    "node-cron": "^4.6.0",
+    "npm": "^11.21.3"
+  }
+}

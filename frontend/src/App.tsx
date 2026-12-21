@@ -228,7 +228,7 @@ export function App() {
                 {loading
                   ? "Обновляем..."
                   : subscription
-                    ? "Отключить пуши"
+                    ? "Отключить"
                     : "Включить пуши"}
               </button>
               <button
